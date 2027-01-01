@@ -1,22 +1,20 @@
 {
-  "name": "kidjustin-k-v13",
-  "version": "13.0.0",
-  "description": "WhatsApp Bot - Stabilized for Koyeb & Termux",
+  "name": "minima-v14-light",
+  "version": "14.0.0",
+  "description": "MINIMA V14 LIGHT - WhatsApp Bot, stabilized for Koyeb & Termux",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.6.0",
+    "@whiskeysockets/baileys": "7.3.1",
     "awesome-phonenumber": "^5.10.0",
     "axios": "^1.6.0",
     "cheerio": "^1.0.0-rc.12",
     "express": "^4.18.2",
     "file-type": "^16.5.3",
-    "fluent-ffmpeg": "^2.1.2",
     "fs-extra": "^11.1.1",
     "pino": "^8.16.1",
-    "play-dl": "^1.9.6",
     "qrcode-terminal": "^0.12.0",
     "uuid": "^9.0.1",
     "archiver": "^5.3.1",
@@ -24,6 +22,6 @@
     "node-fetch": "^2.7.0"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=20.19.0"
   }
 }
